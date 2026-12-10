@@ -1,0 +1,23 @@
+<!-- Write a JavaScript program to demonstrate callback functions by passing a 
+function as an argument to another function.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Sum(a,b,callback){
+            let result = a + b;
+            callback(result);
+        }
+        function Display(result){
+            document.write("Sum is : ",result);
+        }
+        Sum(2,3,Display);
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!-- Create an HTML page and use JavaScript DOM methods to change the heading 
+text and background color when a button is clicked.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading">Hello World!</h1>
+    <button onclick="change()">Click Me</button>
+    <script>
+        function change(){
+            document.getElementById("heading").innerHTML = "Hi";
+            document.getElementById("heading").style.color = "blue";
+        }
+    </script>
+</body>
+</html>

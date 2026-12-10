@@ -1,0 +1,52 @@
+<!-- Demonstrate JavaScript built-in functions and form validation using simple 
+conditions and regular expressions (Regex). Validate a name and mobile number.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="return validateForm()">
+        Name:
+        <input type="text" id="name">
+        <br><br>
+
+        Mobile Number:
+        <input type="text" id="mobile">
+        <br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <script>
+        function validateForm(){
+            let name = document.getElementById("name").value;
+            let mobile = document.getElementById("mobile").value;
+
+            if(name == ""){
+                alert("Please enter your name");
+                return false;
+            }
+            let namePattern = /^[A-Za-z ]+$/;
+
+            if(!namePattern.test(name)){
+                alert("Enter valid name");
+                return false;
+            }
+
+            let mobilePattern = /^[0-9]{10}$/;
+
+            if(!mobilePattern.test(mobile)){
+                alert("Enter valid 10 digit mobile number");
+                return false;
+            }
+
+            alert("Form Submitted Successfully!");
+            return true;
+        }
+    </script>
+</body>
+</html>
