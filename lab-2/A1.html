@@ -1,0 +1,37 @@
+<!-- Demonstrate the difference between var, let and const in JavaScript with simple 
+examples. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var b = 10;
+        var b = 20;
+
+        let a = 2;
+        a = 3;
+
+        const c = 11;
+
+        function A1(){
+            var b = 22;
+            const c = 12;
+
+            document.write("a : ",a + "<br>");
+            document.write("b : ",b + "<br>");
+            document.write("c : ",c + "<br>");
+        }
+
+        A1();
+        
+        document.write("a : ",a + "<br>");
+        document.write("b : ",b + "<br>");
+        document.write("c : ",c + "<br>");
+    </script>
+</body>
+</html>

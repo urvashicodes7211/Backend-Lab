@@ -1,0 +1,24 @@
+<!-- Demonstrate the for...in loop by displaying all property names and values of a 
+student object.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const stu = {
+            name : "Urvashi",
+            age : 18,
+            branch : "CSE",
+        };
+        
+        for(let key in stu){
+            console.log(key,stu[key]);
+        }
+    </script>
+</body>
+</html>

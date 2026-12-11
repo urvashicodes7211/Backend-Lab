@@ -1,0 +1,29 @@
+<!-- Demonstrate array and object destructuring by extracting values from an array 
+and properties from an object.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const arr = [1,2,3,4,5];
+        const [a,b,c] = arr;
+        document.write("Array Values: " + a + " " + b + " " + c + "<br>");
+
+        const stu = {
+            name : "Urvashi",
+            age : 18,
+            branch : "CSE",
+        };
+        
+        const {name,age} = stu; 
+        document.write("Name: " + name + "<br>");
+        document.write("Age: " + age);
+
+    </script>
+</body>
+</html>

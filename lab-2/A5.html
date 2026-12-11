@@ -1,0 +1,22 @@
+<!-- Demonstrate the spread operator by copying one array into another array and 
+combining two arrays.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const a = [1,2,3,4,5];
+        const b = [...a];
+        document.write(b + "<br>");
+
+        const c = [6,7];
+        const d = [...a,...c];
+        document.write(d);
+    </script>
+</body>
+</html>
